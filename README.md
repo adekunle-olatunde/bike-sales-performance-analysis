@@ -22,7 +22,7 @@ The project was developed using \*\*Excel, Tableau, Power BI, and DAX\*\*, with 
 
 ### Tableau — Executive Overview
 
-![Tableau Executive Overview](tableau/01_bike_sales_overview.png)
+![Tableau Executive Overview](tableau/01_bike_sales_overview.png.png)
 
 ### Tableau — Product & Customer Analysis
 
