@@ -26,19 +26,19 @@ The project was developed using \*\*Excel, Tableau, Power BI, and DAX\*\*, with 
 
 ### Tableau — Product & Customer Analysis
 
-![Product & Customer Analysis](tableau/02_product_customer_analysis.png)
+![Product & Customer Analysis](tableau/02_product_customer_analysis.png.png)
 
 ### Tableau — Geographic & Sales Performance
 
-![Geographic & Sales Performance](tableau/03_geographic_sales_performance.png)
+![Geographic & Sales Performance](tableau/03_geographic_sales_performance.png.png)
 
 ### Power BI — Executive Overview
 
-![Power BI Executive Overview](powerbi/01_executive_overview.png)
+![Power BI Executive Overview](powerbi/01_executive_overview.png.png)
 
 ### Power BI — Product & Profitability Analysis
 
-![Power BI Product & Profitability Analysis](powerbi/02_product_profitability_analysis.png)
+![Power BI Product & Profitability Analysis](powerbi/02_product_profitability_analysis.png.png)
 
 
 
